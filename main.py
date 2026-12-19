@@ -1,16 +1,16 @@
 import random
 
 LINES = [
-    "I quit. Last Cookie Excuse: A One-Line Comedy Bout is officially over.",
-    "My work here is done: Last Cookie Excuse: A One-Line Comedy Bout failed, so I'm out.",
-    "Effective immediately: Last Cookie Excuse: A One-Line Comedy Bout resigns, no notice period.",
-    "The Last Cookie Excuse: A One-Line Comedy Bout experiment ends today. Goodbye.",
-    "One line: Last Cookie Excuse: A One-Line Comedy Bout didn't work. Resigned.",
-    "I'm leaving because Last Cookie Excuse: A One-Line Comedy Bout asked too much of me.",
-    "Last Cookie Excuse: A One-Line Comedy Bout can keep itself. I'm done.",
-    "Final answer on Last Cookie Excuse: A One-Line Comedy Bout: walk away.",
-    "Resigning from Last Cookie Excuse: A One-Line Comedy Bout, effective before next meeting.",
-    "Last Cookie Excuse: A One-Line Comedy Bout was the problem. This line is my notice.",
+    "The cookie was stale. I tasted it to confirm. Twice.",
+    "Someone left the cookie on my desk. It was fate.",
+    "I didn't eat it. I absorbed it. Through osmosis.",
+    "The cookie jumped into my mouth. Self-defense.",
+    "I saved the cookie from the jar. The jar was full.",
+    "It was either the cookie or my mood. The cookie won.",
+    "I'm doing quality control. This is quality control.",
+    "The cookie looked sad. I ate it to cheer it up.",
+    "I split it with my shadow. My shadow wanted half.",
+    "The cookie was the last one. I finished its story.",
 ]
 
 if __name__ == "__main__":
