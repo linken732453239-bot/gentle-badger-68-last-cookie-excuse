@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/linken732453239-bot/gentle-badger-68-last-cookie-excuse/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/leaderboard)
 [![reward](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/linken732453239-bot/gentle-badger-68-last-cookie-excuse/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
 
-Last Cookie Excuse: A One-Line Comedy Bout
+The cookie was stale. I tasted it to confirm. Twice.
 
 ## Run it
 ```sh
